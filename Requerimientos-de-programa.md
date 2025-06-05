@@ -1,0 +1,2 @@
+- Java JDK instalado
+- IDE como IntelliJ IDEA o Visual Studio Code
